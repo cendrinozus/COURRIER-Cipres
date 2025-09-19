@@ -1,0 +1,77 @@
+{
+    "datepicker": {
+        "toggleCalendar": "Calendrier"
+    },
+    "calendar": {
+        "today": "Hoy"
+    },
+    "dateinput": {
+        "increment": "Incrementar valor",
+        "decrement": "Disminuir valor"
+    },
+    "numerictextbox": {
+        "increment": "Incrementar valor",
+        "decrement": "Disminuir valor"
+    },
+    "grid": {
+        "groupPanelEmpty": "Faites glisser un en-tête de colonne et déposez-le ici pour regrouper par cette colonne",
+        "noRecords": "Aucun enregistrement disponible.",
+        "pagerFirstPage": "Aller à la première page",
+        "pagerPreviousPage": "Aller à la page précédente",
+        "pagerNextPage": "Aller à la page suivante",
+        "pagerLastPage": "Aller à la dernière page",
+        "pagerPage": "Page",
+        "pagerOf": "de",
+        "pagerTotalPages": "{0}",
+        "pagerItems": "Elément",
+        "pagerInfo": "{0} - {1} de {2} Eléments",
+        "pagerItemsPerPage": "Eléments par page",
+        "filterEqOperator": "Est égal à",
+        "filterNotEqOperator": "N'est pas égal à",
+        "filterIsNullOperator": "Est nul",
+        "filterIsNotNullOperator": "N'est pas null",
+        "filterIsEmptyOperator": "Est vide",
+        "filterIsNotEmptyOperator": "N'est pas vide",
+        "filterStartsWithOperator": "Commence par",
+        "filterContainsOperator": "Contient",
+        "filterNotContainsOperator": "Ne contient pas",
+        "filterEndsWithOperator": "Se termine par",
+        "filterGteOperator": "Est supérieur ou égale à",
+        "filterGtOperator": "Est supérieur à",
+        "filterLteOperator": "Est inférieur ou égale à",
+        "filterLtOperator": "Est inférieur à",
+        "filterIsTrue": "Vrai",
+        "filterIsFalse": "Faux",
+        "filterBooleanAll": "(Tous)",
+        "filterAfterOrEqualOperator": "Est après ou égale à",
+        "filterAfterOperator": "Est après à",
+        "filterBeforeOperator": "Est avant à",
+        "filterBeforeOrEqualOperator": "Est avant ou égale à",
+        "filterSubmitButton": "Filtrer",
+        "filterClearButton": "Effacer",
+        "filterAndLogic": "Et",
+        "filterOrLogic": "Ou",
+        "filterTitle": "Filtre",
+        "sortAscending": "Tri croissant",
+        "sortDescending": "Tri décroissant",
+        "searchPlaceholder": "Recherche",
+        "filterCheckAll": "Tout cocher"
+    },
+    "upload": {
+        "cancel": "Annuler",
+        "clearSelectedFiles": "Effacer les fichiers séléctionnés",
+        "dropFilesHere": "Déplacer les fichiers ici",
+        "headerStatusUploaded": "Importé",
+        "headerStatusUploading": "Importation...",
+        "invalidFileExtension": "Cette extension n'est pas prise en charge.",
+        "invalidFiles": "Fichiers invalides.",
+        "invalidMaxFileSize": "Taille maximale dépacée.",
+        "invalidMinFileSize": "Taille minimale réquise.",
+        "remove": "Enlever",
+        "retry": "Réessayer",
+        "select": "Sélectionner...",
+        "uploadSelectedFiles": "Imorter ces fichiers",
+        "total": "Total",
+        "files": "fichiers"
+    }
+}

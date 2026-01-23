@@ -28,7 +28,8 @@ const Connexion = () => {
         
         var formData = new FormData();
         formData.append("login",login);
-        formData.append("motDePasse",md5(passSimple).toUpperCase());
+        //formData.append("motDePasse",md5(passSimple).toUpperCase());
+        formData.append("motDePasse",passSimple);
         
         //requete serveur
         //traitment

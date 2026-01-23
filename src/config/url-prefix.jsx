@@ -4,6 +4,8 @@
 export const URL_PREFIX="https://ged.lacipres.org:443/gedcipres/";
 //export const URL_PREFIX="http://127.0.0.1:5000/gedcipres/";
 export const LOGOUT_TIME=5; // temps en minute
+export const TYPE_DEPLOY="DEV"; // Type deploiement
+//export const TYPE_DEPLOY="PROD"; // Type deploiement
 export const REFRESH_TIME=60000; // temps en minute
 //export const URL_ETAT="https://172.20.40.135/jasperserver/rest_v2/reports/reports/";
 //export const URL_ETAT="http://172.20.40.135:8080/jasperserver/rest_v2/reports/reports/";

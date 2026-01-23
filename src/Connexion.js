@@ -6,7 +6,7 @@ import md5 from "md5";
 import Erreur from "./dialogs/Erreur";
 import logo from  './img/logo.png';
 import SendFormData from "./dal/SendFormData";
-import { URL_PREFIX } from "./config/url-prefix";
+import { URL_PREFIX ,TYPE_DEPLOY} from "./config/url-prefix";
 //import { CurrentUserContext } from "./config/Context";
 
 const Connexion = () => {
@@ -28,8 +28,13 @@ const Connexion = () => {
         
         var formData = new FormData();
         formData.append("login",login);
-        //formData.append("motDePasse",md5(passSimple).toUpperCase());
-        formData.append("motDePasse",passSimple);
+        if(TYPE_DEPLOY==="DEV")
+        {
+            formData.append("motDePasse",md5(passSimple).toUpperCase());
+        }
+        else{
+            formData.append("motDePasse",passSimple); 
+        }
         
         //requete serveur
         //traitment
